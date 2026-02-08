@@ -3,6 +3,8 @@
 [![PyPI version](https://img.shields.io/pypi/v/blocksimpy.svg)](https://pypi.org/project/blocksimpy/)
 [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green.svg)](LICENSE)
+[![Downloads](https://pepy.tech/badge/blocksimpy)](https://pepy.tech/project/blocksimpy)
+
 
 A discrete event simulator for blockchain networks supporting Proof-of-Work, Proof-of-Stake, and Proof-of-Space consensus mechanisms. Models mining competition, validator selection, farmer allocation, block propagation, difficulty adjustment, and economic incentives. Includes attack simulations (selfish mining, 51% attacks, eclipse attacks) for security research and education. Enables controlled experimentation with blockchain protocols without operating live cryptocurrency nodes.
 
